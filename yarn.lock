@@ -425,17 +425,17 @@ pend@~1.2.0:
   resolved "https://registry.npmjs.org/pend/-/pend-1.2.0.tgz"
   integrity sha1-elfrVQpng/kRUzH89GY9XI4AelA=
 
-playwright-chromium@^1.66.0:
-  version "1.66.0"
-  resolved "https://registry.npmjs.org/playwright-chromium/-/playwright-chromium-1.66.0.tgz"
-  integrity sha512-Qxgso6rgotX0XOCeSnF51vuL3dxh/MPO3el8fGoTP5YD4u7sQ4ollH22PbupPalWHccEGATvxbZpaqIYgk1TMw==
+playwright-chromium@^1.66.1:
+  version "1.66.1"
+  resolved "https://registry.npmjs.org/playwright-chromium/-/playwright-chromium-1.66.1.tgz"
+  integrity sha512-PEeU0lLZ7W/Ii6rPrQbi1z5ry0SCAEpoPMGDBoy8eIXnAAj3s+IO0coGFMG4KXw8JXl5jftBPrthC3tc26wRKA==
   dependencies:
-    playwright-core "1.66.0"
+    playwright-core "1.66.1"
 
-playwright-core@1.66.0:
-  version "1.66.0"
-  resolved "https://registry.npmjs.org/playwright-core/-/playwright-core-1.66.0.tgz"
-  integrity sha512-VjAtmvoI0E5oNYeas7l4sVNybr2Q0fW67YLQGdXQgYvG4YV2DivtSDRaKnVuJuRYhqE6lBs/Mbq7B0FELupSjA==
+playwright-core@1.66.1:
+  version "1.66.1"
+  resolved "https://registry.npmjs.org/playwright-core/-/playwright-core-1.66.1.tgz"
+  integrity sha512-lP5efAl+gYWinAxY57w9Nmrx84KG5xTxwNkMp+wygEFVXHLLjSIoVqRqW0DgJlLcTdr4qOKjyiyMb3tLHxJBAg==
 
 playwright@^1.14.1:
   version "1.14.1"
